@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# TensorFlow
+*.keras
+*.h5
+checkpoint*
+logs/
+
+# MATLAB
+*.asv
+slprj/
+
+# Generated Gaussian data
+data/raw/gaussian/*.mat
+!data/raw/gaussian/.gitkeep
+
+# Generated Hanning data
+data/raw/hanning/*.mat
+!data/raw/hanning/.gitkeep
+
+# Processed datasets
+data/processed/*.npz
+!data/processed/.gitkeep
+
+# Generated control results
+results/control/*
+!results/control/.gitkeep
+
+# Generated figures
+results/figures/*
+!results/figures/.gitkeep
+
+# Trained models and training artefacts
+results/models/*
+!results/models/.gitkeep
+
+# MATLAB-QuTiP verification outputs
+results/verification/*
+!results/verification/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
